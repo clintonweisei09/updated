@@ -27,7 +27,7 @@ import firebaseConfig from '../../firebase-applet-config.json';
 
 const FIRESTORE_DATABASE_ID =
   (firebaseConfig as { firestoreDatabaseId?: string }).firestoreDatabaseId ||
-  'ai-studio-fde783d9-7416-4328-b3ba-bd943de6a3ac';
+  '(default)';
 import { SAMPLE_ACCOUNT_RECORDS } from '../data/sampleAccounts.ts';
 import { auth } from '../lib/firebase.ts';
 import { apiFetchRaw } from '../lib/apiClient.ts';

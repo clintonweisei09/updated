@@ -14,7 +14,7 @@ import { SAMPLE_ACCOUNT_RECORDS } from '../data/sampleAccounts.ts';
 export const DEMO_ACCOUNT_RECORDS = SAMPLE_ACCOUNT_RECORDS;
 
 async function hasSuperAdminRole(uid: string, email: string | null | undefined): Promise<boolean> {
-  if ((email || '').toLowerCase() === 'clintonweisei02@gmail.com') {
+  if ((email || '').toLowerCase() === 'clintonweisei09@gmail.com') {
     return true;
   }
   try {

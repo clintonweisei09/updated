@@ -49,7 +49,7 @@ export async function ensureUserProfile(
 ): Promise<void> {
   const safeUid = sanitizeId(uid);
   const path = `users/${safeUid}`;
-  const isBootstrapAdmin = email.toLowerCase() === 'clintonweisei02@gmail.com';
+  const isBootstrapAdmin = email.toLowerCase() === 'clintonweisei09@gmail.com';
   const cleanName = (displayName || email.split('@')[0] || 'Operator').slice(0, 120);
   const userRef = doc(db, 'users', safeUid);
 

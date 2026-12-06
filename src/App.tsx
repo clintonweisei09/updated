@@ -219,7 +219,7 @@ function MegaManagerShell() {
   }, [initializeSignedInUser]);
 
   const userEmail = user?.email || '';
-  const isBootstrappedAdmin = userEmail.toLowerCase() === 'clintonweisei02@gmail.com';
+  const isBootstrappedAdmin = userEmail.toLowerCase() === 'clintonweisei09@gmail.com';
 
   const currentUserProfile = useMemo(
     () => users.find((u) => u.uid === user?.uid) || null,

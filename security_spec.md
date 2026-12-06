@@ -2,7 +2,7 @@
 
 ## 1. Data Invariants
 1. **Verified Identity Required**: Every read/write requires `request.auth != null && request.auth.token.email_verified == true`.
-2. **Ownership & Role Isolation**: All operational collections (`advertiser_accounts`, `email_connections`, `advertisements`, `advertisement_templates`, `advertisement_locations`, `automation_tasks`, `automation_logs`, `integration_credentials`, `approval_requests`, `audit_logs`, `notifications`) enforce `ownerId == request.auth.uid` on create and read/list, or bootstrapped verified admin (`clintonweisei02@gmail.com`).
+2. **Ownership & Role Isolation**: All operational collections (`advertiser_accounts`, `email_connections`, `advertisements`, `advertisement_templates`, `advertisement_locations`, `automation_tasks`, `automation_logs`, `integration_credentials`, `approval_requests`, `audit_logs`, `notifications`) enforce `ownerId == request.auth.uid` on create and read/list, or bootstrapped verified admin (`clintonweisei09@gmail.com`).
 3. **No Privilege Escalation**: Users creating `/users/{uid}` cannot assign themselves `admin` or `super_admin` roles unless they are the bootstrapped admin.
 4. **No Plaintext Credentials**: `advertiser_accounts` and `integration_credentials` schemas strictly reject any `password`, `refreshToken`, `cookie`, or `rawSecret` shadow fields via `keys().hasOnly(...)`.
 5. **Immutable Audit & Temporal Integrity**: `createdAt` must equal `request.time` on creation and cannot be mutated on update. `ownerId` cannot be reassigned on update. `audit_logs` and `automation_logs` are append-only (no client update/delete).

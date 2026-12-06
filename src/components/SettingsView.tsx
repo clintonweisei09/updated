@@ -236,7 +236,7 @@ export function SettingsView({
                     <td className={`py-2.5 px-3 ${DISPLAY_COLORS.name}`}>{u.displayName}</td>
                     <td className={`py-2.5 px-3 text-xs ${DISPLAY_COLORS.email}`}>{u.email}</td>
                     <td className="py-2.5 px-3">
-                      {isSuperAdmin && u.email.toLowerCase() !== 'clintonweisei02@gmail.com' ? (
+                      {isSuperAdmin && u.email.toLowerCase() !== 'clintonweisei09@gmail.com' ? (
                         <select
                           value={u.role}
                           onChange={async (e) => {
@@ -264,7 +264,7 @@ export function SettingsView({
                     <td className="py-2.5 px-3">
                       {isSuperAdmin &&
                       u.uid !== currentUserProfile?.uid &&
-                      u.email.toLowerCase() !== 'clintonweisei02@gmail.com' ? (
+                      u.email.toLowerCase() !== 'clintonweisei09@gmail.com' ? (
                         <select
                           value={u.status}
                           onChange={async (e) => {
